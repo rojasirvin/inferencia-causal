@@ -16,7 +16,9 @@ project:
     # Tarea 1 publicada el 23 de septiembre de 2026 (entrega: lunes 22).
     # Tarea 2 publicada el 6 de octubre de 2026 (entrega: martes 6).
     # Tarea 3 publicada el 17 de noviembre de 2026 (entrega: lunes 16).
-    - "!tareas/tarea-4-respuestas.qmd"
+    # Tarea 4 publicada el 6 de diciembre de 2026 (entrega: jueves 3).
+    # Borrador de trabajo de las últimas tres clases; no se publica.
+    - "!extesiones.qmd"
 
 execute:
   freeze: auto
